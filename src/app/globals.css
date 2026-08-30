@@ -24,3 +24,66 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.confetti-piece {
+  position: absolute;
+  top: -32px;
+  width: 10px;
+  height: 18px;
+  border-radius: 2px;
+  animation: confetti-fall 2.8s ease-in infinite;
+}
+
+.firework {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border-radius: 9999px;
+  box-shadow:
+    0 -42px #f97316,
+    30px -30px #22c55e,
+    42px 0 #38bdf8,
+    30px 30px #e879f9,
+    0 42px #facc15,
+    -30px 30px #fb7185,
+    -42px 0 #a78bfa,
+    -30px -30px #2dd4bf;
+  animation: firework-pop 1.4s ease-out infinite;
+}
+
+.firework-delay {
+  animation-delay: 0.35s;
+}
+
+.firework-delay-long {
+  animation-delay: 0.7s;
+}
+
+@keyframes confetti-fall {
+  0% {
+    opacity: 0;
+    transform: translateY(-40px) rotate(0deg);
+  }
+  10% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(110vh) rotate(540deg);
+  }
+}
+
+@keyframes firework-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.2);
+  }
+  35% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.35);
+  }
+}
