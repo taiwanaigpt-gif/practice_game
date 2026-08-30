@@ -10,7 +10,7 @@ export default function Home() {
             practice1 抽獎
           </h1>
           <p className="text-base leading-7 text-zinc-600 dark:text-zinc-400">
-            點擊按鈕，有 10% 機率中獎。
+            點擊按鈕，有 50% 機率中獎。
           </p>
         </div>
         <div className="flex flex-col items-center gap-4">
